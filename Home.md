@@ -1,2 +1,29 @@
 # Temporary Documentation Collection
 
+## Scenarios
+
+### Creating Request for Another User
+
+# For category inspectors
+```gherkin
+When I am Inspector of a Category
+  And I create a new Request for this Category
+Then I see a 'Requester' User-Selector
+  And the User-Selector is prefilled with my Name
+  And I can search for, find and select a user from this Category
+  And I can search for, but NOT find and NOT select a user from this Category
+```
+
+#### Not as a requester only
+```gherkin
+When I am Requester of a Category
+  And I create a new Request for this Category where I am not Inspector
+Then I do NOT see a 'Requester' User-Dropdown
+```
+
+#### Not as inspector of different category
+```gherkin
+When I am Inspector of a Category
+  And I create a new Request for a Category where I am not Inspector
+Then I do NOT see a 'Requester' User-Dropdown
+```
