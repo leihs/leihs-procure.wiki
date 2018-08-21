@@ -32,6 +32,24 @@ When I am Inspector of a Category
 Then I do NOT see a 'Requester' User-Dropdown
 ```
 
+### Filtering by state
+
+- There are 4 possible States of a Request
+  1. **`NEW`**: not inspected yet, e.g. no `approved_quantity` was entered
+  2. **`APPROVED`**: the `approved_quantity` is at least the `requested_quantity`
+  3. **`PARTIALLY_APPROVED`**: the `approved_quantity` is less than the `requested_quantity`
+  4. **`DENIED`**: the `approved_quantity` is **0** 
+
+- Admin and Inspectors can always see and filter for all 4 States.
+- Requesters can see all States for past Budgetperiods. For non-past Budgetperiods, the last 3 States are *only* allowed to be viewed/filtered for as an aggregate state **`IN_APPROVAL`**. 
+
+#### As a Requester, 
+```gherkin
+When I am Inspector of a Category
+  And I create a new Request for a Category where I am not Inspector
+Then I do NOT see a 'Requester' User-Dropdown
+```
+
 
 ## Schema Notes
 
