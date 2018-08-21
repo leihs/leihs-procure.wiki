@@ -9,10 +9,12 @@
   3. **`PARTIALLY_APPROVED`**: the `approved_quantity` is less than the `requested_quantity`
   4. **`DENIED`**: the `approved_quantity` is **0** 
 
-- Admin and Inspectors can always see and filter for all 4 States.
-- Requesters can see all States for past Budgetperiods. For non-past Budgetperiods, the last 3 States are *only* allowed to be viewed/filtered for as an aggregate state **`IN_APPROVAL`**. 
-
-
+- Admins and Inspectors can always see and filter for all 4 States.
+- Requesters are only allowed to see/filter for States depending on the selected Budgetperiod(s)
+  * ❓❓❓in requesting phase: the State is always shown as **`NEW`** (independent of the actual entered data)❓❓❓
+  * in inspecting phase: the last 3 States are *only* allowed to be viewed/filtered for as an aggregate state **`IN_APPROVAL`**
+  * past: all States allowed
+ 
 ## Scenarios
 
 ⚠️ *Those are not automatic tests, just text in a similar format, while we collect them and evaluate the testing strategy.*
