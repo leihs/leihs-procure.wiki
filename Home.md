@@ -4,7 +4,7 @@
 
 ### Creating Request for Another User
 
-# For category inspectors
+#### For category inspectors
 ```gherkin
 When I am Inspector of a Category
   And I create a new Request for this Category
