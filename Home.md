@@ -27,3 +27,8 @@ When I am Inspector of a Category
   And I create a new Request for a Category where I am not Inspector
 Then I do NOT see a 'Requester' User-Dropdown
 ```
+
+
+## Schema Notes
+
+- there is `room.general` but not `building.general`
