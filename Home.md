@@ -10,8 +10,8 @@ When I am Inspector of a Category
   And I create a new Request for this Category
 Then I see a 'Requester' User-Selector
   And the User-Selector is prefilled with my Name
-  And I can search for, find and select a user from this Category
-  And I can search for, but NOT find and NOT select a user from this Category
+  And I can search for, find and select a Requester
+  And I can search for, but NOT find and NOT select a non-Requester
 ```
 
 #### Not as a requester only
