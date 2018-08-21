@@ -2,6 +2,8 @@
 
 ## Scenarios
 
+⚠️ *Those are not automatic tests, just text in a similar format, while we collect them and evaluate the testing strategy.*
+
 ### Creating Request for Another User
 
 > NOTE: same is true when editing/updating a Request
