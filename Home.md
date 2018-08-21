@@ -1,1 +1,2 @@
-Welcome to the leihs-procure wiki!
+# Temporary Documentation Collection
+
