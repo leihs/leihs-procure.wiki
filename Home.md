@@ -4,6 +4,8 @@
 
 ### Creating Request for Another User
 
+> NOTE: same is true when editing/updating a Request
+
 #### For category inspectors
 ```gherkin
 When I am Inspector of a Category
