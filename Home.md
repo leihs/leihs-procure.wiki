@@ -31,4 +31,4 @@ Then I do NOT see a 'Requester' User-Dropdown
 
 ## Schema Notes
 
-- there is `room.general` but not `building.general`
+- there is `room.general` but not `building.general`?
