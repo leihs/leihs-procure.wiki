@@ -14,7 +14,7 @@
   * ❓❓❓in requesting phase: the State is always shown as **`NEW`** (independent of the actual entered data)❓❓❓
   * in inspecting phase: the last 3 States are *only* allowed to be viewed/filtered for as an aggregate state **`IN_APPROVAL`**
   * past: all States allowed
- 
+
 ## Scenarios
 
 ⚠️ *Those are not automatic tests, just text in a similar format, while we collect them and evaluate the testing strategy.*
