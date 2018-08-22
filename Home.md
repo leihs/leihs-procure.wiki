@@ -10,10 +10,10 @@
   4. **`DENIED`**: the `approved_quantity` is **0** 
 
 - Admins and Inspectors can always see and filter for all 4 States.
-- Requesters are only allowed to see/filter for States depending on the selected Budgetperiod(s)
-  * ❓❓❓in requesting phase: the State is always shown as **`NEW`** (independent of the actual entered data)❓❓❓
-  * in inspecting phase: the last 3 States are *only* allowed to be viewed/filtered for as an aggregate state **`IN_APPROVAL`**
-  * past: all States allowed
+- Requesters are NOT allowed to see/filter for those "real" States for BudgetPeriods *that are not past the inspection phase*. Instead, the State of those Requests is only dependendent on the current phase of the BudgetPeriod they are in
+  * **`NEW`**: inspection phase of the BudgetPeriod has not yet started
+  * **`IN_APPROVAL`**: inspection phase of the BudgetPeriod is ongoing
+  * for past BudgetPeriod: all States allowed (like for Inspectors)
 
 - In the UI, all possible State-Filters are offered. State-Filters that are not allowed for a BudgetPeriod are **ignored** in the API.
 
