@@ -15,6 +15,8 @@
   * in inspecting phase: the last 3 States are *only* allowed to be viewed/filtered for as an aggregate state **`IN_APPROVAL`**
   * past: all States allowed
 
+- In the UI, all possible State-Filters are offered. State-Filters that are not allowed for a BudgetPeriod are **ignored**.
+
 ## Scenarios
 
 ⚠️ *Those are not automatic tests, just text in a similar format, while we collect them and evaluate the testing strategy.*
