@@ -15,7 +15,7 @@
   * **`IN_APPROVAL`**: inspection phase of the BudgetPeriod is ongoing
   * for past BudgetPeriod: all States allowed (like for Inspectors)
 
-- In the UI, all possible State-Filters are offered. State-Filters that are not allowed for a BudgetPeriod are **ignored** in the API.
+- In the UI, all possible State-Filters are offered. State-Filters that are not allowed for a BudgetPeriod are **ignored** in the API. Example: If I send a filter it will be applied to all requests in BudgetPeriods where I am allowed to use that filter – and where I am not allowed to use it it has no effect at all (as if I would not have sent it)
 
 ## Scenarios
 
